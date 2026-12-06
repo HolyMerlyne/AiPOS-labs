@@ -200,4 +200,35 @@ Sending 5, 100-byte ICMP Echos to 192.168.8.10, timeout is 2 seconds:
 !!!!!
 Success rate is 100 percent (5/5), round-trip min/avg/max = 8/10/17 ms
 ```
+P2-P3:
+```
+C:\>ping 192.168.6.10
 
+Pinging 192.168.6.10 with 32 bytes of data:
+
+Reply from 192.168.6.10: bytes=32 time=10ms TTL=126
+Reply from 192.168.6.10: bytes=32 time=12ms TTL=126
+Reply from 192.168.6.10: bytes=32 time=11ms TTL=126
+Reply from 192.168.6.10: bytes=32 time=10ms TTL=126
+
+Ping statistics for 192.168.6.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 10ms, Maximum = 12ms, Average = 10ms
+```
+P4-P1
+```
+C:\>ping 192.168.1.10
+
+Pinging 192.168.1.10 with 32 bytes of data:
+
+Reply from 192.168.1.10: bytes=32 time=10ms TTL=125
+Reply from 192.168.1.10: bytes=32 time=10ms TTL=125
+Reply from 192.168.1.10: bytes=32 time=1ms TTL=125
+Reply from 192.168.1.10: bytes=32 time=2ms TTL=125
+
+Ping statistics for 192.168.1.10:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 10ms, Average = 5ms
+```
